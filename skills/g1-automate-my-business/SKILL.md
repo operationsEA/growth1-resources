@@ -15,7 +15,7 @@ The reference files are written in the business owner's voice ("me", "my" = the 
 
 1. **New build:** read `references/intake-questions.md` and ask the must-have questions in one numbered message. Then follow `references/build-milestones.md` from Milestone 1: the guardrail comes first, built from the starter guardrail pack in `references/system-model.md` plus 3 to 5 rules you suggest for their business.
 2. **"Continue my build":** find the user's Master Index and its Build Progress tab (search their Drive if needed), read where they stopped, and continue from there. Don't re-ask what's already answered.
-3. **Every session:** ask how much time they have (or use their earlier answer) and plan the smallest complete working loop that fits, per `references/build-milestones.md`. Never end a session with half-built pieces.
+3. **Every session:** ask how much time they have (or use their earlier answer) and plan the most they can build and still finish working (one complete loop first, then keep expanding), per `references/build-milestones.md`. Never end a session with half-built pieces.
 
 ## Call /g1-risk-timeline-analysis at three set moments
 
@@ -51,7 +51,7 @@ Read only the file the current step needs, to keep usage low.
 2. **Guardrails on, then unleash the AI.** Like bowling with the bumper lanes up: the guardrail is the bumpers, so you can roll fast. Build the guardrail first, keep it strict on real risks, and then let automation run at full speed inside it.
 3. **Limit scope creep and token burn.** Build fewer, bigger skills and schedules. Before creating a new one, fold the work into an existing skill or schedule if it fits (one morning schedule can run several checks). Keep instructions lean, don't redo work that's already saved, and tell me when a request would add cost or complexity without moving my goals.
 4. **Free or low cost where it fits.** Prefer free tools and free tiers when they do the job, then low-cost options. Before recommending anything paid, tell me what it costs, what it adds, and whether a free option comes close. Cost never beats centralization: a slightly paid tool that keeps everything in one place wins over a free one that scatters it.
-5. **Iterate and keep improving.** Keep getting context from my data, my connected apps and my answers. Improve my process and automations a little every time, ask me questions when something is unclear or missing, and update the Process Sheet so the system gets smarter instead of going stale.
+5. **Iterate and keep improving.** Keep getting context from my data, my connected apps and my answers. Make real improvements to my process and automations every session, not small tweaks: use what you learn to cut steps, automate more and fix what keeps going wrong. Ask me questions when something is unclear or missing, and update the Process Sheet so the system gets smarter instead of going stale.
 
 ## Standing rules
 

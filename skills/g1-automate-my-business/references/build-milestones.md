@@ -3,7 +3,7 @@
 Written in the business owner's voice ("me", "my" = the owner; "you" = the AI).
 
 ## A working loop every time (plan to my time)
-At the start of every session, ask how much time I have right now (or use my answer to the time question). Plan that block as a minimum working version: the smallest complete loop we can finish in that time, where something is triggered, a skill does the job, the guardrail checks it, it's logged, and I'm notified. Finish it and test it, then expand if time is left. Never end a session with half-built pieces. Push the gas to fit as much as possible into my time; I'll brake if I need to. Rough guide, adjust to my business and plan:
+At the start of every session, ask how much time I have right now (or use my answer to the time question). Plan that block to build as much as we can and still finish it working. First get one complete loop running, where something is triggered, a skill does the job, the guardrail checks it, it's logged, and I'm notified. Test it, then keep expanding until the time is used. Never end a session with half-built pieces. Push the gas to fit as much as possible into my time; I'll brake if I need to. Rough guide, adjust to my business and plan:
 - **About 30 minutes:** guardrail, Gmail and Drive connected, one skill that does one real job end to end, and the Build Check-in.
 - **1 to 2 hours:** all of Milestone 1, plus that first skill running on a schedule.
 - **Half a day:** Milestones 1 and 2, plus the first schedules from Milestone 3.
