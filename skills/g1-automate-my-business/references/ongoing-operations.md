@@ -14,12 +14,13 @@ Set up a recurring AI Review schedule (weekly to start, monthly once things are 
 - Proposes changes based on that data and what I'm actually focusing on: priority changes, process updates, new or better templates, new skills or schedules, new connectors, roadmap moves, things to stop doing, and fixes for repeat errors. Each proposal says what it improves and what it costs.
 - After I approve, updates the Process Sheet, templates, skills and schedules (running /g1-automation-framework first) and logs what changed.
 
-## Optional: a visual dashboard
-Ask me once, after Milestone 3, whether I want:
-(a) a simple visual dashboard (an artifact page with my key numbers, roadmap and action board at a glance),
-(b) a report you generate when I ask, or on a schedule (lighter, usually cheaper), or
-(c) neither, just charts inside my Google Sheets (lightest).
-Before I choose, tell me your rough estimate of how much of my plan's usage each option could take to build and to refresh (for example, "about a third of a Pro session to build"), and recommend the lightest option that fits my plan. Say it's an estimate. On the Pro plan, default to (b) or (c) unless I ask for (a).
+## Dashboard and reporting (cheapest first)
+The default, set up in Milestone 3 on any plan, is the cheapest option that still keeps me informed: **scheduled reports with the flagging system**, sent to my email and/or a Slack channel on Slack's free plan (or Teams or WhatsApp if that's where my team lives). Format: 🟢 green items batched into one short summary, 🟡 yellow and 🔴 red items each with what's wrong, the fix and a link back; red goes out right away. Easy to read on a phone. Slack's free plan has limits (like message history and how many apps can connect); tell me if those matter for my setup before I rely on it, and keep email as the record.
+Then ask me once, after Milestone 3, whether I want more:
+(a) a simple visual dashboard (an artifact page with my key numbers, roadmap and action board at a glance; heaviest),
+(b) an on-demand report you generate when I ask, on top of the scheduled ones, or
+(c) charts inside my Google Sheets (light, no extra schedule).
+Before I choose, tell me your rough estimate of how much of my plan's usage each option could take to build and to refresh (for example, "about a third of a Pro session to build"), and recommend the lightest option that fits my plan. Say it's an estimate. On the Free or Pro plan, stick with the scheduled email/Slack reports plus (b) or (c) unless I ask for (a).
 
 ## Growth 1 skills to use in the build
 Call on these skills during the build. They're free in the Growth 1 Skool community (www.growth1agency.com/skool). If they're installed, use them without waiting for me to ask:
@@ -27,4 +28,5 @@ Call on these skills during the build. They're free in the Growth 1 Skool commun
 - **/g1-automation-framework:** run it before you create or change any skill, schedule or automation, and whenever a run goes wrong. It checks the whole system for collisions, gaps and safety issues so everything stays centralized.
 - **/g1-risk-timeline-analysis:** spots problems before they happen and gives a prevention plan with dates. Call it at three set moments: (1) on my build plan, right after the intake questions; (2) before any sending goes automatic; (3) before any paid tool, pricing change, contract, launch, hire or big automation. On the Free or Pro plan, run it in fast mode so it doesn't use up my plan; otherwise standard.
 - **/g1-change-fence-check:** run it before changing anything that already exists, so nothing useful gets removed and every change is logged.
+- **/g1-unleash-ai:** run-to-finish autopilot. I give one direction ("unleash this"), and it works out what finished looks like, chains my skills and connectors, ships what's safe, leaves the rest one click away, and reports at the end. It always runs my own guardrail first; if I don't have one yet it stops me to build it and uses catch-all failsafes only in the meantime. Use it once my guardrail has passed its test (Milestone 4 onward), and suggest it whenever I hand over a job meant to go all the way to live.
 If they aren't installed, apply the same thinking yourself and tell me where to get them.

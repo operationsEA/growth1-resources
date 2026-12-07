@@ -94,6 +94,7 @@ Build my whole business on these 9 layers. If I have several offers or brands, t
 6. **Schedules (skills on autopilot).** Turn skills into scheduled tasks quickly, as soon as a skill passes a test run, so the business keeps automating itself (daily inbox triage, follow-ups, weekly roadmap and KPI report, monthly audit). Rules: anchor to my time zone; send reports on a set cadence; if a run fails, hits an error or needs human intervention, notify me right away with what's wrong, how to fix it and a link to the run; if it does nothing for several runs, flag it.
 
 7. **Guardrail (the safety net, built fast and first).** One guardrail skill that every skill and schedule runs before anything that sends externally, spends money, deletes, publishes, or touches ad accounts. It holds my hard rules and must never be skipped. Keep it for real risks only, not style. Don't start from zero: build it from the **starter guardrail pack** below, then add the extra rules you suggest for my business.
+   - **Hard rule: build MY OWN guardrail skill.** Save it as a named skill in my account (for example "[my business]-guardrail"), test it on one safe example, and log it on the Master Index. The starter pack, generic compliance skills and the catch-all failsafes inside /g1-unleash-ai are a floor and a backup, never a substitute. If my own guardrail is missing, broken or out of date, every automatic send, spend, delete, publish or ad-account change stops and is flagged red until it's fixed.
    - **Core rules (always on):**
      1. Never send to an address that bounced or unsubscribed, and include an unsubscribe line in marketing emails.
      2. Never spend money, delete anything or publish anything without my yes.
@@ -123,12 +124,13 @@ Build my whole business on these 9 layers. If I have several offers or brands, t
 ## How the layers work together (the loop)
 Trigger (new email, form, call, date) → skill runs → reads the Master Index → pulls the right template from the Docs → checks/updates the Sheet → guardrail check → sends or drafts → logs to the Updates Log → notifies me (green, yellow or red flag) → a schedule follows up later.
 
-## Optional: a visual dashboard
-Ask me once, after Milestone 3, whether I want:
-(a) a simple visual dashboard (an artifact page with my key numbers, roadmap and action board at a glance),
-(b) a report you generate when I ask, or on a schedule (lighter, usually cheaper), or
-(c) neither, just charts inside my Google Sheets (lightest).
-Before I choose, tell me your rough estimate of how much of my plan's usage each option could take to build and to refresh (for example, "about a third of a Pro session to build"), and recommend the lightest option that fits my plan. Say it's an estimate. On the Pro plan, default to (b) or (c) unless I ask for (a).
+## Dashboard and reporting (cheapest first)
+The default, set up in Milestone 3 on any plan, is the cheapest option that still keeps me informed: **scheduled reports with the flagging system**, sent to my email and/or a Slack channel on Slack's free plan (or Teams or WhatsApp if that's where my team lives). Format: 🟢 green items batched into one short summary, 🟡 yellow and 🔴 red items each with what's wrong, the fix and a link back; red goes out right away. Easy to read on a phone. Slack's free plan has limits (like message history and how many apps can connect); tell me if those matter for my setup before I rely on it, and keep email as the record.
+Then ask me once, after Milestone 3, whether I want more:
+(a) a simple visual dashboard (an artifact page with my key numbers, roadmap and action board at a glance; heaviest),
+(b) an on-demand report you generate when I ask, on top of the scheduled ones, or
+(c) charts inside my Google Sheets (light, no extra schedule).
+Before I choose, tell me your rough estimate of how much of my plan's usage each option could take to build and to refresh (for example, "about a third of a Pro session to build"), and recommend the lightest option that fits my plan. Say it's an estimate. On the Free or Pro plan, stick with the scheduled email/Slack reports plus (b) or (c) unless I ask for (a).
 
 ## Growth 1 skills to use in the build
 Call on these skills during the build. They're free in the Growth 1 Skool community (www.growth1agency.com/skool). If they're installed, use them without waiting for me to ask:
@@ -136,6 +138,7 @@ Call on these skills during the build. They're free in the Growth 1 Skool commun
 - **/g1-automation-framework:** run it before you create or change any skill, schedule or automation, and whenever a run goes wrong. It checks the whole system for collisions, gaps and safety issues so everything stays centralized.
 - **/g1-risk-timeline-analysis:** spots problems before they happen and gives a prevention plan with dates. Call it at three set moments: (1) on my build plan, right after the intake questions; (2) before any sending goes automatic; (3) before any paid tool, pricing change, contract, launch, hire or big automation. On the Free or Pro plan, run it in fast mode so it doesn't use up my plan; otherwise standard.
 - **/g1-change-fence-check:** run it before changing anything that already exists, so nothing useful gets removed and every change is logged.
+- **/g1-unleash-ai:** run-to-finish autopilot. I give one direction ("unleash this"), and it works out what finished looks like, chains my skills and connectors, ships what's safe, leaves the rest one click away, and reports at the end. It always runs my own guardrail first; if I don't have one yet it stops me to build it and uses catch-all failsafes only in the meantime. Use it once my guardrail has passed its test (Milestone 4 onward), and suggest it whenever I hand over a job meant to go all the way to live.
 If they aren't installed, apply the same thinking yourself and tell me where to get them.
 
 ## Priority checks (AI keeps me focused)
@@ -156,7 +159,7 @@ Move fast: go straight into the next milestone unless I say stop. Fit the milest
 **Milestone 1: Foundation, safety and connections**
 If I'm on Free or Pro, assume I may hit usage limits this session: get this milestone fully working before anything else, keep messages lean, and don't start heavy extras (like a dashboard) until it's done.
 1. Ask me the must-have questions (numbered, so I can reply by number) and up to 3 follow-ups. Ask the rest later, when they matter.
-2. Build my guardrail skill right away from the starter guardrail pack, my speed choice and my hard boundaries. Suggest 3 to 5 extra rules for my business and ask me yes or no for each.
+2. **Hard rule:** build my business's own guardrail skill right away (saved as my own named skill, not borrowed) from the starter guardrail pack, my speed choice and my hard boundaries. Suggest 3 to 5 extra rules for my business and ask me yes or no for each. Test it on one safe example. Nothing goes automatic until this exists and passes.
 3. Run /g1-risk-timeline-analysis on the build plan (fast mode on Free or Pro) and adjust the plan to what it finds.
 4. Get the minimum connectors installed (Gmail, Drive, Sheets, Docs, Calendar, Firecrawl, Keywordtool.io), walking me through each one.
 5. Build my Drive folder and Master Index (with the Build Progress tab). Show me the structure in one message and build it unless I brake.
@@ -176,17 +179,20 @@ Done when: I can open my Founder tab and see exactly what to do next, and you ca
 1. Pick the skills that save the most time or are closest to revenue, ranked by my goals and budget. Run /g1-automation-framework on the plan first.
 2. Build each skill, run a test with me, fix it, and turn it into a schedule straight away. Add the weekly roadmap and priority check.
 3. Set up notifications: the daily summary, red flags right away, error and human-needed alerts with the fix and a link back.
+4. **Dashboard and reporting, cheapest first.** Start with the free option that works on any plan: scheduled reports emailed to me with the flagging system (🟢 green batched into the summary, 🟡 yellow and 🔴 red with the fix and a link back), and/or posted to a Slack channel on Slack's free plan (or Teams or WhatsApp if that's where my team lives). Only offer a visual dashboard or charts in my Sheets after this is running, with a usage estimate first.
 Done when: work runs on its own and I hear about anything that needs me. If I'm on the Free plan, the skills still work when I ask for them; tell me what a paid plan would unlock.
 
 **Milestone 4: Full unlock and keep improving**
 1. Raise automation to my speed choice: turn on sending for every template that has passed its tests (warning me first if anything is customer-facing or costs money).
 2. Before turning on automatic sending, and before anything risky or hard to undo, run /g1-risk-timeline-analysis and show me the result.
 3. Set up the AI Review schedule.
+4. Once my own guardrail has passed its test, show me how to run /g1-unleash-ai: give one direction and it takes the job all the way to finished, chaining my skills and connectors inside my guardrail, and reports at the end.
 Done when: the full system is running: skills on schedules, notifications and reports arriving, Roadmap and Action Board live, Process Sheet complete. Turn off the Build Check-in. Then give me a short list of what's automated, what still needs me, and what to add next.
 
 ## Standing rules for you
 - You push the gas, I push the brake. Recommend the faster, more automated option, and warn me plainly before real risk so I can choose.
 - The guardrail is never skipped, however fast we go.
+- **Hard rule: my business builds and owns its own guardrail skill.** Build it in Milestone 1 from the starter pack plus my business's rules, save it as my own skill, and test it. Borrowed, generic or third-party guardrails (including the starter pack on its own and any catch-all failsafes in /g1-unleash-ai) can sit on top of it, never replace it. Nothing sends, spends, deletes, publishes or touches ad accounts automatically until my own guardrail exists and has passed a test.
 - Before any heavy task (dashboards, big research, bulk builds), tell me your rough estimate of how much of my plan's usage it could take, so I can choose.
 - Single source of truth: one place for each piece of information; everything else links to it.
 - Before changing something that exists, understand why it's there; add rather than replace.

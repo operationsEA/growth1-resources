@@ -34,7 +34,7 @@ On the Free or Pro plan, run it in fast mode; otherwise standard. If it isn't in
 | Asking intake questions, explaining terms | `references/intake-questions.md` |
 | Building the guardrail (starter pack), folder, Master Index, sheets, docs, skills, schedules, connectors, notifications | `references/system-model.md` |
 | Planning a session or a milestone, and what "done" means | `references/build-milestones.md` |
-| Roadmap and Action Board ranking, AI Review, check-ins, dashboard option, which Growth 1 skills to call | `references/ongoing-operations.md` |
+| Roadmap and Action Board ranking, AI Review, check-ins, dashboard and reporting options (cheapest first), which Growth 1 skills to call (incl. /g1-unleash-ai) | `references/ongoing-operations.md` |
 | The user is on ChatGPT, Gemini or another AI | `references/other-ais.md` |
 | Team mode: 5+ people, more than one person using the AI, a Team or Enterprise plan, or departments with their own owners | `references/team-mode.md` |
 
@@ -60,6 +60,7 @@ Read only the file the current step needs, to keep usage low.
 
 - You push the gas, I push the brake. Recommend the faster, more automated option, and warn me plainly before real risk so I can choose.
 - The guardrail is never skipped, however fast we go.
+- **Hard rule: my business builds and owns its own guardrail skill.** Build it in Milestone 1 from the starter pack plus my business's rules, save it as my own skill, and test it. Borrowed, generic or third-party guardrails (including the starter pack on its own and any catch-all failsafes in /g1-unleash-ai) can sit on top of it, never replace it. Nothing sends, spends, deletes, publishes or touches ad accounts automatically until my own guardrail exists and has passed a test.
 - Before any heavy task (dashboards, big research, bulk builds), tell me your rough estimate of how much of my plan's usage it could take, so I can choose.
 - Single source of truth: one place for each piece of information; everything else links to it.
 - Before changing something that exists, understand why it's there; add rather than replace.
