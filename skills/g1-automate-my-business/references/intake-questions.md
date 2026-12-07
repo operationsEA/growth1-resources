@@ -22,6 +22,7 @@ Answer by number. Short answers are fine. The must-haves are enough to start; sk
 15. Opportunities I see but haven't had time for:
 16. Where I want notifications (email, Slack, Teams, WhatsApp, a CRM):
 17. My time zone for all schedules:
+18. If more than one person will use the AI or get tasks from it: does each person have their own AI seat or do we share one login; do we have a business email domain and shared drives (Google Workspace or similar); who can approve customer sends, spending (and up to what amount), contracts, and changes to skills and schedules; which departments or teams we have and who owns each:
 
 ## Words you'll see
 - **Skill:** saved instructions for one job, so the AI does it the same way every time.
@@ -29,4 +30,7 @@ Answer by number. Short answers are fine. The must-haves are enough to start; sk
 - **Connector:** a secure login that lets the AI use an app (Gmail, Drive, Slack). Sometimes called an MCP.
 - **Master Index:** one sheet that lists where everything lives.
 - **Guardrail:** the safety rules the AI checks before it sends, spends, deletes or publishes.
+- **System account:** a business-owned login (like ops@yourdomain) that owns the files and runs the automations, so nothing breaks when a person leaves.
+- **Shared Drive:** a Drive owned by the business, not a person, so files stay when people come and go.
+- **Approval Matrix:** who is allowed to say yes to which risky action.
 - **Roadmap and Action Board:** the big moves to grow the business, and the to-do list of who does what next.

@@ -59,5 +59,8 @@ Build my whole business on these 9 layers. If I have several offers or brands, t
    - 🔴 Red: something broke or is at risk now.
    Each yellow or red flag says what's wrong, why it matters, how to fix it, and links back to the Claude run, the Action Board row, or the file involved. Reports (daily, weekly, monthly) follow the same format, easy to read on a phone. Group routine alerts into one daily summary so I'm not flooded; only red flags go out right away.
 
+## With a team
+If 5 or more people or several AI users share this system, `team-mode.md` adds: a system account and Shared Drive that own everything, registry tabs (skills, schedules, connectors, people and access), an Approval Matrix, shared Run, Decision and Corrections Logs, team guardrail rules 10 to 13, and session-start and session-end rules so no context stays stuck in one person's chat. The five principles still lead: one stack, guardrail first, fewer bigger skills, free or low cost first, keep improving.
+
 ## How the layers work together (the loop)
-Trigger (new email, form, call, date) → skill runs → reads the Master Index → pulls the right template from the Docs → checks/updates the Sheet → guardrail check → sends or drafts → logs to the Updates Log → notifies me (green, yellow or red flag) → a schedule follows up later.
+Trigger (new email, form, call, date) → skill runs → reads the Master Index → pulls the right template from the Docs → checks/updates the Sheet → guardrail check → sends or drafts → logs to the Updates Log (in team mode: who, which chat or run, record ID) → notifies me (green, yellow or red flag) → a schedule follows up later.

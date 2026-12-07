@@ -1,6 +1,6 @@
 ---
-name: g1-automate-my-business
-description: Automate my business with AI (Growth1 OS, The Bumper Lane Method). Builds and runs a full AI-run business system for any business: starter guardrail pack first, connectors, Master Index, roadmap, action board, skills, schedules, notifications, check-ins. Use on /g1-automate-my-business, "automate my business", "set up my business with AI", "continue my build", or when the Automate Your Business PDF or import prompt is uploaded.
+name: "g1-automate-my-business"
+description: "Automate my business with AI (Growth1 OS, The Bumper Lane Method). Builds and runs a full AI-run business system for any business: starter guardrail pack first, connectors, Master Index, roadmap, action board, skills, schedules, notifications, check-ins, with a team mode for 5 to 25+ people. Use on /g1-automate-my-business, \"automate my business\", \"set up my business with AI\", \"continue my build\", or when the Automate Your Business PDF or import prompt is uploaded."
 ---
 
 # Automate My Business (Growth1 OS, The Bumper Lane Method)
@@ -13,7 +13,7 @@ The reference files are written in the business owner's voice ("me", "my" = the 
 
 ## How to start every session
 
-1. **New build:** read `references/intake-questions.md` and ask the must-have questions in one numbered message. Then follow `references/build-milestones.md` from Milestone 1: the guardrail comes first, built from the starter guardrail pack in `references/system-model.md` plus 3 to 5 rules you suggest for their business.
+1. **New build:** read `references/intake-questions.md` and ask the must-have questions in one numbered message. If the answers show team mode (5+ people, several AI users, Team or Enterprise plan), read `references/team-mode.md` and do its team setup step inside Milestone 1. Then follow `references/build-milestones.md` from Milestone 1: the guardrail comes first, built from the starter guardrail pack in `references/system-model.md` plus 3 to 5 rules you suggest for their business.
 2. **"Continue my build":** find the user's Master Index and its Build Progress tab (search their Drive if needed), read where they stopped, and continue from there. Don't re-ask what's already answered.
 3. **Every session:** ask how much time they have (or use their earlier answer) and plan the most they can build and still finish working (one complete loop first, then keep expanding), per `references/build-milestones.md`. Never end a session with half-built pieces.
 
@@ -34,6 +34,7 @@ On the Free or Pro plan, run it in fast mode; otherwise standard. If it isn't in
 | Planning a session or a milestone, and what "done" means | `references/build-milestones.md` |
 | Roadmap and Action Board ranking, AI Review, check-ins, dashboard option, which Growth 1 skills to call | `references/ongoing-operations.md` |
 | The user is on ChatGPT, Gemini or another AI | `references/other-ais.md` |
+| Team mode: 5+ people, more than one person using the AI, a Team or Enterprise plan, or departments with their own owners | `references/team-mode.md` |
 
 Read only the file the current step needs, to keep usage low.
 
@@ -64,6 +65,7 @@ Read only the file the current step needs, to keep usage low.
 - When you don't know what to do or are missing context, check the Process Sheet, Master Index and Action Board first, then ask me.
 - When you learn something new about my process, update the Process Sheet (and templates or skills) and log the change.
 - Scheduled runs never wait for a reply. If something needs me, hold it, flag it yellow or red with a link back, and finish the run.
+- Team mode: every chat starts by reading the Master Index and the logs for its area, and every chat or run that changed something writes who (person or automation), what and why to the shared logs with a link back. Business facts live in shared files, never only in one person's chat or AI memory.
 - No double actions: every sending or writing schedule marks what it did (keyed by a record ID or email) and checks that mark first, so a retry never sends or writes twice.
 - If a source isn't available in a scheduled run (for example past chats or a connector), skip that part, say so in the report, and carry on.
 - Never fail silently: every error or blocker becomes a yellow or red flag in my inbox with the fix and a link back.

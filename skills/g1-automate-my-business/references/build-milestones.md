@@ -16,6 +16,7 @@ Move fast: go straight into the next milestone unless I say stop. Fit the milest
 **Milestone 1: Foundation, safety and connections**
 If I'm on Free or Pro, assume I may hit usage limits this session: get this milestone fully working before anything else, keep messages lean, and don't start heavy extras (like a dashboard) until it's done.
 1. Ask me the must-have questions (numbered, so I can reply by number) and up to 3 follow-ups. Ask the rest later, when they matter.
+1b. **Team mode:** if 5+ people or several AI users are involved, do the team setup step in `team-mode.md` now (system account, Shared Drive, registries, Approval Matrix, shared logs, Team Context Pack) so everything after it is built in the shared place.
 2. Build my guardrail skill right away from the starter guardrail pack, my speed choice and my hard boundaries. Suggest 3 to 5 extra rules for my business and ask me yes or no for each.
 3. Run /g1-risk-timeline-analysis on the build plan (fast mode on Free or Pro) and adjust the plan to what it finds.
 4. Get the minimum connectors installed (Gmail, Drive, Sheets, Docs, Calendar, Firecrawl, Keywordtool.io), walking me through each one.
@@ -27,14 +28,14 @@ Done when: I'm connected, protected, I know my next 3 actions, and one schedule 
 **Milestone 2: Roadmap, people and playbook**
 1. Ask the remaining questions you now need.
 2. Build my Growth Roadmap and Action Board (with my Founder tab and a tab for each person who gets tasks), ranked, with my next action steps.
-3. Build People & Partners and map who does what: the flows and handoffs between me, my team, contractors and partners.
+3. Build People & Partners (in team mode, with People & Access and the onboarding checklist for each person) and map who does what: the flows and handoffs between me, my team, contractors and partners.
 4. Build my Process Sheet, the core Sheets and Docs, and a first Master Email Templates doc.
 5. For every other app I use, check for a connector and walk me through installing the useful ones.
 Done when: I can open my Founder tab and see exactly what to do next, and you can draft real emails from my templates.
 
 **Milestone 3: Skills and schedules, fast**
 1. Pick the skills that save the most time or are closest to revenue, ranked by my goals and budget. Run /g1-automation-framework on the plan first.
-2. Build each skill, run a test with me, fix it, and turn it into a schedule straight away. Add the weekly roadmap and priority check.
+2. Build each skill, run a test with me, fix it, and turn it into a schedule straight away. In team mode, give each one an owner and a backup owner, run it on the system account, and add it to the Skills and Schedules Registries. Add the weekly roadmap and priority check.
 3. Set up notifications: the daily summary, red flags right away, error and human-needed alerts with the fix and a link back.
 Done when: work runs on its own and I hear about anything that needs me. If I'm on the Free plan, the skills still work when I ask for them; tell me what a paid plan would unlock.
 
