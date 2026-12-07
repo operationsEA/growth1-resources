@@ -14,7 +14,17 @@ Each skill lives in its own folder under `skills/`, with a `SKILL.md` and any re
 
 | Skill | What it does | Last updated |
 |---|---|---|
-| *(coming soon)* | | |
+| [g1-activity-report](skills/g1-activity-report) | Founder-level activity audit across every business unit. | 2026-12-07 |
+| [g1-anti-ai-slop](skills/g1-anti-ai-slop) | Copywriting rule set that stops content from reading like AI slop. | 2026-12-07 |
+| [g1-automation-framework](skills/g1-automation-framework) | Use BEFORE any change to a skill, scheduled task, connector workflow or automation: create, edit, rename, merge, delete, recreate, pause, reschedule, or... | 2026-12-07 |
+| [g1-change-fence-check](skills/g1-change-fence-check) | Run before changing anything that already exists (content, pages, schema, docs, sheets, templates, processes, SOPs, workflows, skills, automations, Claude... | 2026-12-07 |
+| [g1-client-agency-communication](skills/g1-client-agency-communication) | Rewrite or draft client-facing messages in a warm, casual, "partner not vendor" agency voice — for Slack, email, or portal messages. | 2026-12-07 |
+| [g1-co-pilot-operator](skills/g1-co-pilot-operator) | Copilot for anyone executing a task they haven't done before. | 2026-12-07 |
+| [g1-cold-email-response-drafter](skills/g1-cold-email-response-drafter) | Drafts replies to inbound responses on a cold email campaign, for any business, product or service offering. | 2026-12-07 |
+| [g1-new-thought-timelines](skills/g1-new-thought-timelines) | Finds grounded, genuinely new takes on any topic: maps what everyone (and every LLM) already says and where that consensus is moving, researches widely,... | 2026-12-07 |
+| [g1-ppc-copilot](skills/g1-ppc-copilot) | Standalone Amazon ads co-pilot across Sponsored Products, Brands, Display and DSP — thirteen modes, any of which runs alone. | 2026-12-07 |
+| [g1-press-release-writer](skills/g1-press-release-writer) | Write a distribution-ready, SEO-targeted press release. | 2026-12-07 |
+| [g1-risk-timeline-analysis](skills/g1-risk-timeline-analysis) | Spots issues before they happen: looks forward with branching timelines and backward with a premortem, covers common and fringe scenarios, reads direction,... | 2026-12-07 |
 
 ## License
 
