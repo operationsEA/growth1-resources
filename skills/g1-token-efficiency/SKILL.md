@@ -162,3 +162,7 @@ When asked what something costs or would save, answer in **one line**: `≈ X% o
 - **Rough inputs:** baseline at the start of each run or chat (system, skill descriptions, connectors: Small/Medium/Large); what it reads and writes; chat length (every message re-reads the chat; cached re-reads cost about 1/10; scheduled runs start cold); model weight (strongest 5, mid 1, light 0.3); output and reasoning about 5× input.
 - **Convert:** 1% of the week ≈ `K` mid-model-equivalent tokens.
 - **Tuning without logging:** when someone mentions the real weekly %, compare it with the estimate and propose a new `K` as a rule update. Never ask anyone to log usage.
+
+---
+
+**More free skills, updates and help:** join the Growth 1 Skool community at https://www.growth1agency.com/skool

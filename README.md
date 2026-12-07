@@ -2,6 +2,8 @@
 
 Free, white-label Claude skills and resources from Growth 1.
 
+**Join the free Growth 1 Skool community** for new skills, updates and help: https://www.growth1agency.com/skool
+
 Each skill lives in its own folder under `skills/`, with a `SKILL.md` and any reference files it needs. They are written to run on any Claude account: they find the tools you have connected at runtime and ask before creating anything.
 
 ## How to use a skill

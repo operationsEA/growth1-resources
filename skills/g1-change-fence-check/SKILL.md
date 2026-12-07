@@ -76,3 +76,7 @@ Full checks use the same lines with more evidence per reason, a dependency list,
 - Business-specific rules (voice, banned words, required phrases, what must never be removed) come from the account at run time; this skill never hard-codes them.
 - If a source or tool fails, try another that can read the same thing before giving up, and say which one failed.
 - Before anything leaves the session (publish, send, share, change a live account), run whatever guardrail, compliance or send-check skill the account has, matched by what it does. A guardrail block always wins.
+
+---
+
+**More free skills, updates and help:** join the Growth 1 Skool community at https://www.growth1agency.com/skool

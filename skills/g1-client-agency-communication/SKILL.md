@@ -371,3 +371,7 @@ moments only. Never on bad news or routine ops.
 - **Pull context first.** Check what the user gave, the account's memory, project files and instructions, and connected tools for the business this run is about: what it does, audience, voice, approved claims, standing rules, and brands or people to keep separate. Ask once, batched, only for what is still missing. In a scheduled or unattended run, don't ask; note what was missing.
 - Use only the context of the business this run is about; never mix in another client's or brand's details.
 - **Final guardrail pass.** Before anything leaves the session (send, post, publish, spend, delete, share externally, change a live account or automation), look for any guardrail, compliance, legal, brand-safety or send-check skill available in this session, matched by what it does, not by name, and run every one whose trigger fits. If none is available, ask once whether a check exists. A guardrail block always wins. Say in one line which checks ran.
+
+---
+
+**More free skills, updates and help:** join the Growth 1 Skool community at https://www.growth1agency.com/skool

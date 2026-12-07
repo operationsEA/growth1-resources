@@ -68,3 +68,7 @@ Read only the file the current step needs, to keep usage low.
 - Never fail silently: every error or blocker becomes a yellow or red flag in my inbox with the fix and a link back.
 - Keep it simple and lean: combine skills and schedules instead of adding new ones, and keep everything on the central stack unless there's a clear reason not to.
 - Before any send, spend, delete, publish or ad-account change, run a final guardrail check: the user's own guardrail skill (built in Milestone 1), plus any guardrail or compliance skill available in the session, matched by what it does. A guardrail block always wins.
+
+---
+
+**More free skills, updates and help:** join the Growth 1 Skool community at https://www.growth1agency.com/skool

@@ -257,3 +257,7 @@ If the source is thin, say so in Phase 1 and offer to rebuild it properly rather
 If the user supplies several skills, run Phase 1 for all of them first as a short comparison table, then take each one through Phases 2–6 in turn.
 
 When this skill runs on itself, as it did to produce this version, treat its own references to proposal tools, eval skills and plugin customizers as connector-map rows with ladders. That is why Phase 6 and the limits section above describe fallbacks.
+
+---
+
+**More free skills, updates and help:** join the Growth 1 Skool community at https://www.growth1agency.com/skool
