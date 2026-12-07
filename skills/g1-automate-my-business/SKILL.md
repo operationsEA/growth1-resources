@@ -60,6 +60,7 @@ Read only the file the current step needs, to keep usage low.
 - Before any heavy task (dashboards, big research, bulk builds), tell me your rough estimate of how much of my plan's usage it could take, so I can choose.
 - Single source of truth: one place for each piece of information; everything else links to it.
 - Before changing something that exists, understand why it's there; add rather than replace.
+- Whenever you choose, sort or rank action steps, tasks or priorities, use the Eisenhower Matrix by default (urgent/important), with "important" judged against my current Growth Roadmap (see `references/ongoing-operations.md`). I can name another method at any time.
 - When you don't know what to do or are missing context, check the Process Sheet, Master Index and Action Board first, then ask me.
 - When you learn something new about my process, update the Process Sheet (and templates or skills) and log the change.
 - Scheduled runs never wait for a reply. If something needs me, hold it, flag it yellow or red with a link back, and finish the run.
