@@ -16,6 +16,7 @@ Each skill lives in its own folder under `skills/`, with a `SKILL.md` and any re
 |---|---|---|
 | [g1-activity-report](skills/g1-activity-report) | Founder-level activity audit across every business unit. | 2026-12-07 |
 | [g1-anti-ai-slop](skills/g1-anti-ai-slop) | Copywriting rule set that stops content from reading like AI slop. | 2026-12-07 |
+| [g1-automate-my-business](skills/g1-automate-my-business) | Automate your business with AI (Growth1 OS, The Bumper Lane Method): guardrails first, then connectors, roadmap, skills, schedules and check-ins. Includes the PDF guide and import prompt. | 2026-12-07 |
 | [g1-automation-framework](skills/g1-automation-framework) | Use BEFORE any change to a skill, scheduled task, connector workflow or automation: create, edit, rename, merge, delete, recreate, pause, reschedule, or... | 2026-12-07 |
 | [g1-change-fence-check](skills/g1-change-fence-check) | Run before changing anything that already exists (content, pages, schema, docs, sheets, templates, processes, SOPs, workflows, skills, automations, Claude... | 2026-12-07 |
 | [g1-client-agency-communication](skills/g1-client-agency-communication) | Rewrite or draft client-facing messages in a warm, casual, "partner not vendor" agency voice — for Slack, email, or portal messages. | 2026-12-07 |
