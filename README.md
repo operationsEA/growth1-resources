@@ -25,6 +25,7 @@ Each skill lives in its own folder under `skills/`, with a `SKILL.md` and any re
 | [g1-ppc-copilot](skills/g1-ppc-copilot) | Standalone Amazon ads co-pilot across Sponsored Products, Brands, Display and DSP — thirteen modes, any of which runs alone. | 2026-12-07 |
 | [g1-press-release-writer](skills/g1-press-release-writer) | Write a distribution-ready, SEO-targeted press release. | 2026-12-07 |
 | [g1-risk-timeline-analysis](skills/g1-risk-timeline-analysis) | Spots issues before they happen: looks forward with branching timelines and backward with a premortem, covers common and fringe scenarios, reads direction,... | 2026-12-07 |
+| [g1-token-efficiency](skills/g1-token-efficiency) | Cut Claude token spend without losing accuracy: lean rules, operator nudges, a report-only token audit and cost as % of the weekly allowance. | 2026-12-07 |
 
 ## License
 
