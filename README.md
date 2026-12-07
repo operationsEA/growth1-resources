@@ -26,6 +26,7 @@ Each skill lives in its own folder under `skills/`, with a `SKILL.md` and any re
 | [g1-press-release-writer](skills/g1-press-release-writer) | Write a distribution-ready, SEO-targeted press release. | 2026-12-07 |
 | [g1-risk-timeline-analysis](skills/g1-risk-timeline-analysis) | Spots issues before they happen: looks forward with branching timelines and backward with a premortem, covers common and fringe scenarios, reads direction,... | 2026-12-07 |
 | [g1-token-efficiency](skills/g1-token-efficiency) | Cut Claude token spend without losing accuracy: lean rules, operator nudges, a report-only token audit and cost as % of the weekly allowance. | 2026-12-07 |
+| [white-label-skill-refinery](skills/white-label-skill-refinery) | Analyze, white-label and harden any existing skill so it runs on any account, then publish the clean copy to a public skills repo. | 2026-12-07 |
 
 ## License
 
